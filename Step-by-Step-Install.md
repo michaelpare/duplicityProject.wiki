@@ -98,10 +98,10 @@ Then run:
 
 `sudo ldconfig`
 
-# Google Developer's Console:
+# Step 4: Google Developer's Console
 [Google API Key Config](https://github.com/michaelpare/duplicityProject/wiki/Create-Google-API)
 
-# Configurations
+# Step 5: Configurations
 
 ### Create Config File
 
@@ -109,3 +109,50 @@ Then run:
 
 ![](https://i.imgur.com/LqNA6Yn.png)
 
+Download this file here:
+
+### Set up GOOGLE_DRIVE_SETTINGS variable:
+
+`export GOOGLE_DRIVE_SETTINGS=/home/<username>/.duplicity/credentials`
+
+# Step 6: Test Duplicity
+
+### Create Test Files:
+
+`cd ~`
+
+`mkdir test`
+
+`touch test/file{1..100}`
+
+### Run Duplicity
+
+`duplicity ~/test gdocs://<google_account_name>@gmail.com/backup`
+
+This will lead you to a verification link, which you should copy paste into a web browser. After allowing permissions, it will give you a code that you have to paste into the program. Duplicity should store a cache at `/home/<username>/.duplicity/gdrive.cache` so you don't have to do this again.
+
+You will also notice that Duplicity will automatically create a GPG passphrase and encryption for the file. If it doesn't, simply create a key and use `--encrypt-key <gpg_public_key_id>` in the duplicity command to encrypt. 
+
+If this is successful, the output will look like this:
+
+![](https://i.imgur.com/TWzRjgg.png)
+
+# Step 7: Creating the Hourly Backup Script and Implementing mysqldump
+
+We will use cron to make an hourly task.
+
+`nano /etc/cron.hourly/duplicity.full`
+
+### duplicity.full:
+
+![](https://i.imgur.com/WYWdq2y.png)
+
+Set Permissions:
+
+`chmod 755 /etc/cron.hourly/duplicity.full`
+
+# Step 9: Test and Verify Backup
+
+Download the backup by using the command:
+
+`duplicity gdocs://<google_account_name>@gmail.com/duplicity ~/test`

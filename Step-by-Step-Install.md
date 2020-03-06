@@ -51,16 +51,26 @@ This backup command zips all databases into a single file that is timestamped.
 Run the following, if python doesn't work then run all of those commands without 3s: 
 
 `sudo apt-get install libpopt-dev libpopt0
+
 sudo apt-get install libbz2-dev
+
 sudo apt-get install pip3 pip python3 python3-setuptools python3-dev
+
 pip install pydrive (this is the library that handles OAuth2 negotiation between Duplicity and Google Drive API)
 
+
 cd ~
+
 wget https://github.com/librsync/librsync/archive/v2.2.0.tar.gz
+
 tar xzvf v2.2.0.tar.gz -C librsync
+
 cd librsync
+
 sudo cmake .
+
 sudo make all check
+
 sudo make && sudo make install`
 
 ## Duplicity

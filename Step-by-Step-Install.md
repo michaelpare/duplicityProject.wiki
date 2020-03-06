@@ -153,7 +153,7 @@ Download this file here:
 
 [File Link](https://github.com/michaelpare/duplicityProject/blob/master/duplicity.full)
 
-###Set Permissions:
+### Set Permissions:
 
 `chmod 755 /etc/cron.hourly/duplicity.full`
 

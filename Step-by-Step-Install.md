@@ -129,7 +129,7 @@ Download this file here:
 
 ### Run Duplicity
 
-`duplicity ~/test gdocs://<google_account_name>@gmail.com/backup`
+`duplicity ~/test gdocs://<google_account_name>@gmail.com/duplicity`
 
 This will lead you to a verification link, which you should copy paste into a web browser. After allowing permissions, it will give you a code that you have to paste into the program. Duplicity should store a cache at `/home/<username>/.duplicity/gdrive.cache` so you don't have to do this again.
 

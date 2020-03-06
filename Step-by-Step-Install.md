@@ -111,6 +111,8 @@ Then run:
 
 Download this file here:
 
+[File Link](https://github.com/michaelpare/duplicityProject/blob/master/credentials.txt)
+
 ### Set up GOOGLE_DRIVE_SETTINGS variable:
 
 `export GOOGLE_DRIVE_SETTINGS=/home/<username>/.duplicity/credentials`
@@ -146,6 +148,10 @@ We will use cron to make an hourly task.
 ### duplicity.full:
 
 ![](https://i.imgur.com/WYWdq2y.png)
+
+Download this file here:
+
+[File Link](https://github.com/michaelpare/duplicityProject/blob/master/duplicity.full)
 
 Set Permissions:
 

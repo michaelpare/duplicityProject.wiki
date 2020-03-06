@@ -75,11 +75,14 @@ Run the following, if python doesn't work then run all of those commands without
 
 ## Duplicity
 
-`cd ~
-wget https://code.launchpad.net/duplicity/0.8-series/0.8.11/+download/duplicity-0.8.11.1596.tar.gz
-tar xzvf duplicity*
-cd duplicity*
-sudo python setup.py install`
+`cd ~`
+`wget https://code.launchpad.net/duplicity/0.8-series/0.8.11/+download/duplicity-0.8.11.1596.tar.gz`
+
+`tar xzvf duplicity*`
+
+`cd duplicity*`
+
+`sudo python setup.py install`
 
 ## Set up a definition for LD_LIBRARY_PATH
 

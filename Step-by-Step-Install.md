@@ -100,3 +100,12 @@ Then run:
 
 # Google Developer's Console:
 [Google API Key Config](https://github.com/michaelpare/duplicityProject/wiki/Create-Google-API)
+
+# Configurations
+
+### Create Config File
+
+`nano /home/<username>/.duplicity/credentials`
+
+![](https://i.imgur.com/LqNA6Yn.png)
+

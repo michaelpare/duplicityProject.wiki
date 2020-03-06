@@ -85,4 +85,5 @@ Then run:
 
 `sudo ldconfig`
 
-[### Google API Key Config](https://github.com/michaelpare/duplicityProject/wiki/Create-Google-API)
+### Google Developer's Console:
+[Google API Key Config](https://github.com/michaelpare/duplicityProject/wiki/Create-Google-API)
